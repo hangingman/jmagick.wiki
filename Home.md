@@ -9,7 +9,6 @@ gradle test
 
 gradle init \
   --type java-library \
-  --dsl groovy \
   --package magick \
   --project-name jmagick  \
   --no-split-project  \
