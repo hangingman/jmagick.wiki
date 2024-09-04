@@ -10,9 +10,8 @@ gradle test
 gradle init \
   --type java-library \
   --dsl groovy \
-  --test-framework junit-jupiter \
-  --package my.project \
-  --project-name my-project  \
+  --package magick \
+  --project-name jmagick  \
   --no-split-project  \
   --java-version 17
 
