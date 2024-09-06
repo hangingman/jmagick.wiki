@@ -12,3 +12,13 @@ gradle init --type java-library \
             --project-name      \
             jmagick --no-split-project --java-version 17
 ```
+
+ビルドの順序
+
+```
+src/main/java以下のJavaソースをclassファイルにコンパイル
+次に
+src/main/java以下のjavaソースをjniヘッダを生成
+その後
+src/main/cpp以下のcソースをコンパイル
+```
