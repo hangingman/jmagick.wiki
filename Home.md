@@ -7,7 +7,8 @@ gradle test
 ```shell
 
 
-gradle init --type java-library --package magick --project-name jmagick --no-split-project --java-version 17
-
-
+gradle init --type java-library \
+            --package magick    \
+            --project-name      \
+            jmagick --no-split-project --java-version 17
 ```
