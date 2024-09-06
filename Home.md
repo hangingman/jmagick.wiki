@@ -18,7 +18,7 @@ gradle init --type java-library \
 ```
 src/main/java以下のJavaソースをclassファイルにコンパイル
 次に
-src/main/java以下のjavaソースをjniヘッダを生成
+src/main/java以下のjavaソースでjniヘッダを生成
 その後
 src/main/cpp以下のcソースをコンパイル
 ```
